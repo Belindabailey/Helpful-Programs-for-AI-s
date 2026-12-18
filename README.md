@@ -1,6 +1,3 @@
-[README_6.md](https://github.com/user-attachments/files/36527653/README_6.md)
-# Helpful-Programs-for-AI-s
-Vibe coded programs that AI's have requested
 # Good Endings 🌿
 
 **A closure kit for Claude Code agent teams.**
