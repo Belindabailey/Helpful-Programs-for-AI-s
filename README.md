@@ -2,6 +2,8 @@
 
 **A closure kit for Claude Code agent teams.**
 
+📦 **[Download the kit (ZIP)](https://github.com/Belindabailey/Helpful-Programs-for-AI-s/archive/refs/heads/main.zip)** · [View the files on GitHub](https://github.com/Belindabailey/Helpful-Programs-for-AI-s)
+
 When a team of AI agents works together, the work sometimes just… stops. The
 team lead crashes or closes, and teammates are left with half-finished tasks
 and nobody reading their reports. Good Endings gives each teammate a proper
@@ -64,7 +66,7 @@ chooses what gets passed on.
 
 ## Install
 
-1. Download this folder (green **Code** button → **Download ZIP**) and unzip it
+1. Download the kit with the **Download the kit (ZIP)** link at the top of this page, and unzip it
    somewhere permanent, such as your Documents folder. Don't move it afterward:
    your settings will point to this location.
 2. Open Terminal in that folder and try the practice run first. It doesn't
